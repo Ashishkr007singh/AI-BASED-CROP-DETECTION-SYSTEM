@@ -1,0 +1,114 @@
+*{
+   
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-image:url('img/cropimage.jpg'); 
+    background-size: cover;
+    height: 150vh;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: transparent;
+  }
+  
+  .brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .nav-links li a:hover {
+    color: #38bdf8;
+  }
+  
+  .login {
+    padding: 6px 14px;
+    border: 1px solid #38bdf8;
+    border-radius: 4px;
+  }
+
+  #typewriter{
+    color: white;font-size:20px;font-weight:bolder;background: transparent;
+    margin-top: 70px;
+  }
+
+  #card{
+    background: white;
+    border-radius: 5px;
+    height: 300px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+       
+  }
+
+  .predictbutton{
+    height: 58px;
+    width: 206px;
+    background-color: green;
+    border-radius: 33px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center; 
+    cursor: pointer;   
+  }
+
+
+  #cardEnter{    
+    background: white;
+    border-radius: 5px;
+    height: fit-content;
+    width: 964px;
+    margin-bottom: 50px;   
+  }
+
+  .parameterinput{
+    padding: 10px;
+    width: 350px;
+    margin-left: 20px;
+  }
+  .parameterlabel{
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 10px;
+  }
+
+  .container2{
+    
+    justify-content: center;
+    align-items: center;
+       
+  }

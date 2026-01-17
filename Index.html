@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Yielding Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="advance.js" defer></script>   
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">ASAS</div>
+      
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#" class="login">Login</a></li>
+        </ul>
+      </nav>
+   
+    <center>
+        <h1 id="typewriter"></h1>       
+    </center>
+<div class="container">
+    <div id="card">
+        <div class="predictbutton" onclick="Predictnow()">
+            <div style="display: flex;">
+                <h2 style="color: azure;">Predict Now</h2>
+            </div>
+        </div>
+
+    </div>
+    <div id="cardEnter" style="display: none;">
+        <center>
+            <h2 style="padding-top: 20px;">Enter Prameter values</h2>
+        </center>
+        <br>
+        <br>
+        <div class="container2">    
+            <div style="display: flex;justify-content: center;align-items: center;">
+                <div>
+                    <h2 class="parameterlabel">Soil Fertility</h2>
+                </div>
+
+                <div>
+                    <select type="" class="parameterinput" id="weatherInput" placeholder="Enter Weather">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+                
+                
+            </div>
+
+            <div style="display: flex;justify-content: center;align-items: center;margin-top: 20px;">
+                <div>
+                    <h2 class="parameterlabel">Rainfall</h2>
+                </div>
+                <div style="margin-left: 51px;">
+                    <select type="" class="parameterinput" id="RainfallInput" placeholder="Enter Weather">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>                
+               
+            </div>
+
+
+            <div style="display: flex;justify-content: center;align-items: center;">
+                <h2 class="parameterlabel">Irrigation</h2>
+                <div style="margin-left: 30px;margin-top: 20px;">
+                    <select type="" class="parameterinput" id="IrrigationInput" placeholder="Enter Weather">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+            </div>
+
+
+            <div style="display: flex;justify-content: center;align-items: center;">
+                <h2 class="parameterlabel">Seed Quaility</h2>
+                <div style="margin-right: 19px;margin-top: 20px;">
+                    <select type="" class="parameterinput" id="SeedInput" placeholder="Enter Weather">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>               
+            </div>
+
+
+            <div style="display: flex;justify-content: center;align-items: center;">
+                <h2 class="parameterlabel">Farming Practice</h2>
+                <div style="margin-right: 60px;margin-top: 20px;">
+                    <select type="" class="parameterinput" id="FarmingInput" placeholder="Enter Weather">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+               
+            </div>
+
+            <div style="display: flex;justify-content: center;align-items: center;margin-top: 30px;">
+                <div class="predictbutton" onclick="Backhome()">
+                    <div style="display: flex;">
+                        <h2 style="color: azure;">Cancel</h2>
+                    </div>
+                </div>
+                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <div class="predictbutton" id="submitBtn">
+                    <div style="display: flex;">
+                        <h2 style="color: azure;">Submit</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p id="Answerss" style="padding: 10px;"></p>
+        <br>
+        <br>
+        <br>
+    </div>
+    </div>
+
+    
+
+   
+</body>
+</html
